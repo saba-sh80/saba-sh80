@@ -47,7 +47,7 @@ Passionate About: AI Engineering, Interactive UI/UX, and Web Technologie
 <h3>​🌐 Backend, AI</h3>
 ​<p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI_(Learning)-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
 <img src="https://img.shields.io/badge/Applied_AI_(Goal)-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
 </p>
 <h3>⚙️ Tools & Workflow</h3>
