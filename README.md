@@ -16,9 +16,9 @@
 
 ```yaml
 Name: Saba Shirazi
-Role: Frontend Developer
-Current Focus: Next.js, Python, React.js, Typescript, Javascript, Tailwind CSS
-Backend: FastAPI, SQLITE, PostgreSQL, MySQL, Pytest
+Role: FullStack Developer
+Frontend: Next.js, React.js, Typescript, Javascript, Tailwind CSS 3, Bootstrap 5
+Backend: Python, FastAPI, SQLITE, PostgreSQL, MySQL, Pytest
 Learning & Growing: AI Integration
 Passionate About: AI Engineering, Interactive UI/UX, and Web Technologie
 ```
