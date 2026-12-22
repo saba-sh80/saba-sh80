@@ -18,7 +18,8 @@
 Name: Saba Shirazi
 Role: Frontend Developer
 Current Focus: Next.js, Python, React.js, Typescript, Javascript, Tailwind CSS
-Learning & Growing: FastAPI for Full-stack & AI Integration
+Backend: FastAPI, SQLITE, PostgreSQL, MySQL, Pytest
+Learning & Growing: AI Integration
 Passionate About: AI Engineering, Interactive UI/UX, and Web Technologie
 ```
 
