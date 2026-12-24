@@ -19,13 +19,13 @@ Name: Saba Shirazi
 Role: FullStack Developer
 Frontend: Next.js, React.js, Typescript, Javascript, Tailwind CSS 4, Bootstrap 5
 Backend: Python, FastAPI, SQLITE, PostgreSQL, MySQL, Pytest
-Learning & Growing: AI Integration
+Learning & Growing: Applied AI Engineering
 Passionate About: AI Engineering, Interactive UI/UX, and Web Technologie
 ```
 
 <p>​🚀 Frontend Developer passionate about crafting interactive, responsive, and high-performance web applications.
 </p>
-<p>​📈 Currently Upgrading my frontend skills with Next.js while diving deep into Python & FastAPI for seamless backend integration.
+<p>​📈 Currently Upgrading my frontend and backend skills with Next.js and FastAPI.
 </p>
 <p>​🤖 AI Enthusiast actively building a foundation to transition into Applied AI Engineering.
 </p>
