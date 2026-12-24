@@ -17,7 +17,7 @@
 ```yaml
 Name: Saba Shirazi
 Role: FullStack Developer
-Frontend: Next.js, React.js, Typescript, Javascript, Tailwind CSS 3, Bootstrap 5
+Frontend: Next.js, React.js, Typescript, Javascript, Tailwind CSS 4, Bootstrap 5
 Backend: Python, FastAPI, SQLITE, PostgreSQL, MySQL, Pytest
 Learning & Growing: AI Integration
 Passionate About: AI Engineering, Interactive UI/UX, and Web Technologie
