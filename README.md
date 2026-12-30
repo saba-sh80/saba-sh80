@@ -23,7 +23,7 @@ Learning & Growing: Applied AI Engineering
 Passionate About: AI Engineering, Interactive UI/UX, and Web Technologie
 ```
 
-<p>​🚀 Frontend Developer passionate about crafting interactive, responsive, and high-performance web applications.
+<p>​🚀 FullStack Developer passionate about crafting interactive, responsive, and high-performance web applications.
 </p>
 <p>​📈 Currently Upgrading my frontend and backend skills with Next.js and FastAPI.
 </p>
